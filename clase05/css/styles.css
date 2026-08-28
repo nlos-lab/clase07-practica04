@@ -1,0 +1,19 @@
+* {
+    box-sizing: border-box;
+}
+header {
+    border: 1px solid black;
+}
+.red {
+    border:3px dotted red;
+}
+section {
+    border: 5px dashed blue;
+    padding: 10px;
+}
+.not2 {
+    margin-top: 30px;
+}
+body {
+    padding: 20px;
+}
